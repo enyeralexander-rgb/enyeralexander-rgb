@@ -93,7 +93,7 @@
 ###
 
 <div align="center">
-  <img src="docs/assets/terminal.svg" width="100%" alt="Projects: 7 live, 3 (Listo para lanzar), 2 (En Desarrollo)">
+  <img src="docs/assets/terminal.svg" width="100%" alt="Projects: 7 live, 8 public repos, 1 (En Desarrollo)">
 </div>
 
 <div align="center">
@@ -113,38 +113,28 @@
 </p>
 
 <div align="center">
-  <img src="docs/assets/pastilla-listo.svg" height="48" alt="(Listo para lanzar)">
-</div>
-
-<p align="center"><sub>One e-commerce platform adapted into three stores. Finished and waiting for their own domain and content.</sub></p>
-
-<p align="center">
-  <img src="docs/assets/card-mont.svg" width="49%" alt="MONT: Premium shapewear brand store with catalog and nationwide delivery. (Listo para lanzar).">
-  <img src="docs/assets/card-hidrocarburos-store.svg" width="49%" alt="Hidrocarburos Store: Online store for a Caracas basketball club: custom jerseys and point of sale. (Listo para lanzar).">
-  <img src="docs/assets/card-mineros-de-bolivar.svg" width="49%" alt="Mineros de Bolívar: Online store for a basketball club, built on a reusable commerce base. (Listo para lanzar).">
-</p>
-
-<div align="center">
   <img src="docs/assets/pastilla-dev.svg" height="48" alt="(En Desarrollo)">
 </div>
 
 <p align="center">
-  <img src="docs/assets/card-hiuk.svg" width="49%" alt="HIUK: Corporate catalog for a manufacturing group, with a landing page per product line. (En Desarrollo).">
   <img src="docs/assets/card-minijuegos-tactiles.svg" width="49%" alt="Touchscreen mini-games: Brand mini-games for touch screens, Android and Android TV. (En Desarrollo).">
 </p>
 
 <h3 align="center">Public code</h3>
 
-<p align="center">Most of my client work is private. These repositories are public so you can read how I build:</p>
+<p align="center">Clean public copies of production code (no commit history, no credentials) so you can read how I build:</p>
 
 <p align="center">
-  <a href="https://github.com/enyeralexander-rgb/portafolio"><b>portafolio</b></a>: desktop-style portfolio with its own window manager, interactive background and a contact messenger with anti-spam, PostgreSQL and email. Next.js · TypeScript · 260+ tests.<br>
-  <a href="https://github.com/enyeralexander-rgb/minijuegos-tactiles"><b>minijuegos-tactiles</b></a>: playable touch mini-games for brand activations, in plain HTML, CSS and JavaScript with tests.<br>
-  <a href="https://github.com/enyeralexander-rgb/LuckyLY"><b>LuckyLY</b></a>: online raffle platform with live roulette, payment review, 2FA and role-based admin.
+  <a href="https://github.com/enyeralexander-rgb/sal-celestial-web"><b>sal-celestial-web</b></a> · <a href="https://github.com/enyeralexander-rgb/parmigiana-web"><b>parmigiana-web</b></a> · <a href="https://github.com/enyeralexander-rgb/allaven-web"><b>allaven-web</b></a> · <a href="https://github.com/enyeralexander-rgb/bespoken-web"><b>bespoken-web</b></a><br>
+  Brand websites with no-code admin panels, role-based auth, SEO and hundreds of unit tests. Next.js · TypeScript · PostgreSQL.<br><br>
+  <a href="https://github.com/enyeralexander-rgb/osiiris-ecommerce"><b>osiiris-ecommerce</b></a>: fashion e-commerce with admin panel and point of sale (payment gateways removed from the public copy).<br>
+  <a href="https://github.com/enyeralexander-rgb/LuckyLY"><b>LuckyLY</b></a>: online raffle platform with live roulette, payment review, 2FA and role-based admin.<br>
+  <a href="https://github.com/enyeralexander-rgb/portafolio"><b>portafolio</b></a>: desktop-style portfolio with its own window manager and a contact messenger with anti-spam. 260+ tests.<br>
+  <a href="https://github.com/enyeralexander-rgb/minijuegos-tactiles"><b>minijuegos-tactiles</b></a>: playable touch mini-games for brand activations in plain HTML, CSS and JavaScript.
 </p>
 
 <div align="center">
-  <img src="docs/assets/cifras.svg" width="100%" alt="7 live projects, 3 ready to launch, 2 in development (En Desarrollo), 22 ERP modules, 140+ PostgreSQL tables">
+  <img src="docs/assets/cifras.svg" width="100%" alt="7 live projects, 8 public repositories, 1 in development (En Desarrollo), 22 ERP modules, 140+ PostgreSQL tables">
 </div>
 
 <details>
@@ -152,7 +142,7 @@
 
 <br>
 
-Soy Alexander Urbaneja, Product Engineer y desarrollador Full Stack, con más de 5 años construyendo aplicaciones web en producción con Next.js, React, TypeScript, Node.js y PostgreSQL: sistemas ERP, e-commerce con punto de venta, paneles de administración y sitios de marca. Vivo en Caracas, Venezuela, y estoy disponible para trabajo remoto. La mayor parte de mi código es privada; el código público está en [portafolio](https://github.com/enyeralexander-rgb/portafolio), [minijuegos-tactiles](https://github.com/enyeralexander-rgb/minijuegos-tactiles) y [LuckyLY](https://github.com/enyeralexander-rgb/LuckyLY). Aquí también muestro resultados: los sitios en producción tienen enlace, lo terminado que aún no se lanza lleva la etiqueta (Listo para lanzar) y lo que sigue en construcción, (En Desarrollo). Mi trabajo visual está en [Behance](https://www.behance.net/alestudiocreative).
+Soy Alexander Urbaneja, Product Engineer y desarrollador Full Stack, con más de 5 años construyendo aplicaciones web en producción con Next.js, React, TypeScript, Node.js y PostgreSQL: sistemas ERP, e-commerce con punto de venta, paneles de administración y sitios de marca. Vivo en Caracas, Venezuela, y estoy disponible para trabajo remoto. La mayor parte de mi código es privada; publiqué copias limpias (sin historial ni credenciales) de los sitios de marca, Osiiris, LuckyLY, mi portafolio y los minijuegos. Aquí también muestro resultados: los sitios en producción tienen enlace y lo que sigue en construcción lleva la etiqueta (En Desarrollo). Mi trabajo visual está en [Behance](https://www.behance.net/alestudiocreative).
 
 </details>
 
