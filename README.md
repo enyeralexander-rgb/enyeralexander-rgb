@@ -142,7 +142,7 @@
 
 <br>
 
-Soy Alexander Urbaneja, Product Engineer y desarrollador Full Stack, con más de 5 años construyendo aplicaciones web en producción con Next.js, React, TypeScript, Node.js y PostgreSQL: sistemas ERP, e-commerce con punto de venta, paneles de administración y sitios de marca. Vivo en Caracas, Venezuela, y estoy disponible para trabajo remoto. La mayor parte de mi código es privada; publiqué copias limpias (sin historial ni credenciales) de los sitios de marca, Osiiris, LuckyLY, mi portafolio y los minijuegos. Aquí también muestro resultados: los sitios en producción tienen enlace y lo que sigue en construcción lleva la etiqueta (En Desarrollo). Mi trabajo visual está en [Behance](https://www.behance.net/alestudiocreative).
+Soy Alexander Urbaneja, Product Engineer y desarrollador Full Stack, con más de 5 años construyendo aplicaciones web en producción con Next.js, React, TypeScript, Node.js y PostgreSQL: sistemas ERP, e-commerce con punto de venta, paneles de administración y sitios de marca. Vivo en Caracas, Venezuela, y estoy disponible para trabajo remoto. La mayor parte de mi código es privada; Aquí también muestro resultados: los sitios en producción tienen enlace y lo que sigue en construcción lleva la etiqueta (En Desarrollo). (https://www.behance.net/alestudiocreative).
 
 </details>
 
